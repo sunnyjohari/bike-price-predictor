@@ -1,0 +1,5 @@
+__pycache__/
+models/
+data/*.csv
+.env
+.DS_Store
